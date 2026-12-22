@@ -60,7 +60,7 @@ public partial class BattleStateMachine
                 : CreateCpuText(canvas.transform, "CpuDeckCount", font, Vector2.zero, new Vector2(220f, 60f));
             enemyInfoText.name = "CpuDeckCount";
         }
-        PositionCpuDeckCount();
+        SetupBattleBoard();
         enemyActiveEffectDisplay?.Clear();
     }
 
@@ -86,7 +86,7 @@ public partial class BattleStateMachine
         enemyInfoText.raycastTarget = false;
     }
 
-    private void LateUpdate() => PositionCpuDeckCount();
+    
 
     private static TMP_Text CreateCpuText(Transform parent, string name, TMP_FontAsset font, Vector2 position, Vector2 size)
     {
