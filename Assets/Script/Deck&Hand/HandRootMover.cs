@@ -11,6 +11,8 @@ public class HandRootMover : MonoBehaviour
         normalPos = handRoot.anchoredPosition;
     }
 
+    public void Rebase() => normalPos = handRoot.anchoredPosition;
+
     public void SetLowered(bool lowered)
     {
         handRoot.anchoredPosition = lowered
@@ -18,3 +20,4 @@ public class HandRootMover : MonoBehaviour
             : normalPos;
     }
 }
+
